@@ -1,0 +1,159 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Top bar */
+.top-bar {
+  background: #002b5c;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 15px;
+  font-size: 13px;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+.top-bar .left-icons a {
+  color: black;
+  margin-right: 10px;
+}
+
+.top-bar .left-icons {
+  background-color: #BFD8DE;
+  border-radius: 5%;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.top-bar .contact-info span {
+  margin-right: 15px;
+}
+
+.top-bar .top-links a {
+  color: #fff;
+  margin: 0 5px;
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 20px;
+}
+
+.navbar .logo img {
+  height: 60px;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar nav ul li {
+  margin-left: 20px;
+}
+
+.navbar nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Hero Banner */
+.hero {
+  position: relative;
+  width: 100%;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Chat Icon */
+#chatIcon {
+  position: absolute;
+  top: 80%;
+  right: 80px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+#chatIcon img {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+#chatIcon img:hover {
+  transform: scale(1.1);
+}
+
+/* Chat Window */
+#chatWindow {
+  display: none;
+  position: fixed;
+  right: 20px;
+  bottom: 120px;
+  width: 300px;
+  height: 400px;
+  background: #fff;
+  border: 2px solid #002b5c;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  padding: 10px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+#chatMessages {
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+#userInput {
+  width: 70%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#sendBtn {
+  width: 25%;
+  padding: 6px;
+  background: #002b5c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#sendBtn:hover {
+  background: #004080;
+}
